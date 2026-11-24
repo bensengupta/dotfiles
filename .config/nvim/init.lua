@@ -431,7 +431,7 @@ require('lazy').setup {
         harpoon:list():add()
       end, { desc = 'Add Harpoon [M]ark (append)' })
 
-      vim.keymap.set('n', '<C-h>', function()
+      vim.keymap.set('n', '<C-n>', function()
         harpoon.ui:toggle_quick_menu(harpoon:list())
       end, { desc = 'Toggle [H]arpoon [L]ist' })
 
